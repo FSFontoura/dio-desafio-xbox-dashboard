@@ -78,10 +78,10 @@ O dashboard consolida as métricas acima em visualizações (KPIs e gráfico):
 
 
 ## Estrutura
-001 base_inicial.xlsx - (fornecido sem cálculos/dashboard preenchidos)
-002_DashBoard_xbox_dio.xlsx - arquivo de entregad do desafio
-003_Xbox_dashboard -  Print dashboard criado
-README.md
+- 001 base_inicial.xlsx - (fornecido sem cálculos/dashboard preenchidos)
+- 002_DashBoard_xbox_dio.xlsx - arquivo de entregad do desafio
+- 003_Xbox_dashboard -  Print dashboard criado
+- README.md
 
 ## Como reproduzir
 Baixe este repositório
